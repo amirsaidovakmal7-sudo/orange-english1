@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>О нашем центре</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/styleAbout.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg bg-dark">
+
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">Orange English</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+                aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="/">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="/about">О нас</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="/courses">Доступные курсы</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Действие
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/leveltest">Узнать свой уровень английского</a></li>
+                        <li><a class="dropdown-item" href="/connect">Связаться с нами</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="row featurette featurette-orange align-items-center rounded-4 shadow-lg">
+    <div class="col-md-7"><h2 class="featurette-heading fw-normal lh-1">Orange English — это современный центр обучения
+        английскому языку, который уже более 8 лет помогает людям уверенно говорить,
+        понимать и использовать английский в жизни, работе и учёбе.</h2>
+        <p class="lead">Мы начали свою работу в 2017 году с одной простой идеи — сделать изучение английского языка
+            доступным, понятным и результативным для каждого.
+            Сегодня Orange English — это сеть учебных центров по всему городу и сотни довольных учеников.</p></div>
+    <div class="col-md-5 d-flex justify-content-center"><img src="/static/media/logo.png"
+                                                             alt="Orange English Logo"
+                                                             class="logo-500 img-fluid">
+    </div>
+</div>
+
+
+<div class="achievements-container p-5 mb-4 rounded-5">
+    <div class="container-fluid py-2">
+        <h2 class="display-5 fw-bold achievement-header text-center mb-5">
+            🎓 Наш опыт и достижения
+        </h2>
+
+        <div class="row g-4 text-center">
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon"><h3>📌</h3></div>
+                    <div class="stat-number"><h3>3 500+</h3></div>
+                    <h3 class="stat-desc">учеников успешно прошли обучение</h3>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon"><h3>📈</h3></div>
+                    <div class="stat-number"><h3>80%</h3></div>
+                    <h3 class="stat-desc">повысили уровень на 1-2 ступени</h3>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon"><h3>🏆</h3></div>
+                    <div class="stat-number"><h3>IELTS / TOEFL</h3></div>
+                    <h3 class="stat-desc">успешная сдача экзаменов</h3>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon"><h3>🌍</h3></div>
+                    <div class="stat-number"><h3>Global</h3></div>
+                    <h3 class="stat-desc">карьера в международных компаниях</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="achievement-footer mt-5 text-center">
+            <p class="fs-4 italic-text">Мы гордимся тем, что видим <strong>реальный результат</strong>, а не просто
+                «пройденный курс».</p>
+        </div>
+    </div>
+</div>
+
+<div class="team-section p-5 mb-4 rounded-5">
+    <div class="row align-items-center">
+        <div class="col-lg-5 mb-4 mb-lg-0">
+            <h1 class="display-4 fw-bold team-title">👩‍🏫 Наша <br><span class="text-orange">команда</span></h1>
+            <p class="team-subtitle fs-4 mt-3">
+                В Orange English работают профи, которые влюблены в английский так же, как и в преподавание.
+            </p>
+            <div class="team-quote">
+                "Для нас важно не только научить, но и вдохновить."
+            </div>
+        </div>
+
+        <div class="col-lg-7">
+            <div class="team-features-list">
+                <div class="team-feature-item">
+                    <span class="feature-icon">💎</span>
+                    <div class="feature-content">
+                        <h3>Сертификаты IELTS 8.0+</h3>
+                        <p>Подтвержденный международный уровень мастерства.</p>
+                    </div>
+                </div>
+
+                <div class="team-feature-item">
+                    <span class="feature-icon">🚀</span>
+                    <div class="feature-content">
+                        <h3>Постоянный апгрейд</h3>
+                        <p>Регулярно повышаем квалификацию и следим за трендами.</p>
+                    </div>
+                </div>
+
+                <div class="team-feature-item">
+                    <span class="feature-icon">💡</span>
+                    <div class="feature-content">
+                        <h3>Просто о сложном</h3>
+                        <p>Разбираем тяжелую грамматику на понятных примерах из жизни.</p>
+                    </div>
+                </div>
+
+                <div class="team-feature-item">
+                    <span class="feature-icon">🎯</span>
+                    <div class="feature-content">
+                        <h3>Личный подход</h3>
+                        <p>Находим ключ к мотивации каждого студента.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="offers-section p-5 mb-4 rounded-5">
+    <div class="container-fluid">
+        <h1 class="display-3 fw-bold text-center mb-5 main-title-orange">📚 Что мы предлагаем</h1>
+
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <div class="offer-box audience-box">
+                    <h2 class="box-title">👨‍👩‍👧‍👦 Мы обучаем</h2>
+                    <ul class="offer-list">
+                        <li><span>•</span> детей и подростков</li>
+                        <li><span>•</span> взрослых и студентов</li>
+                        <li><span>•</span> начинающих и продвинутых</li>
+                        <li><span>•</span> тех, кто готовится к экзаменам</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="offer-box format-box">
+                    <h2 class="box-title">⚙️ Форматы обучения</h2>
+                    <div class="format-tags">
+                        <div class="tag-item">Групповые занятия</div>
+                        <div class="tag-item">Индивидуально</div>
+                        <div class="tag-item">Онлайн обучение</div>
+                        <div class="tag-item">Офлайн в офисе</div>
+                        <div class="tag-item">Гибкое расписание</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="mission-section p-5 mb-4">
+    <div class="container text-center">
+        <div class="mission-icon">✨</div>
+
+        <h1 class="display-3 fw-bold mission-title mb-4">Наша миссия</h1>
+
+        <div class="mission-content-wrapper">
+            <span class="quote-mark open">“</span>
+
+            <p class="mission-text">
+                Наша миссия — помочь каждому ученику заговорить на английском
+                <span class="highlight">уверенно и без страха</span>.
+                Мы создаём атмосферу, где обучение становится не просто уроком,
+                а захватывающим открытием.
+            </p>
+
+            <span class="quote-mark close">”</span>
+        </div>
+    </div>
+</div>
+
+<div class="why-us-section p-5 mb-4 rounded-5">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-5 text-white">🚀 Почему выбирают <span class="text-orange">нас</span></h1>
+
+        <div class="steps-wrapper">
+            <div class="step-item step-1">
+                <div class="step-icon">📍</div>
+                <div class="step-content">Удобное расположение филиалов</div>
+            </div>
+
+            <div class="step-item step-2">
+                <div class="step-icon">📚</div>
+                <div class="step-content">Современная методика обучения</div>
+            </div>
+
+            <div class="step-item step-3">
+                <div class="step-icon">🎯</div>
+                <div class="step-content">Видимый результат</div>
+            </div>
+
+            <div class="step-item step-4">
+                <div class="step-icon">🤝</div>
+                <div class="step-content">Поддержка на каждом этапе</div>
+            </div>
+        </div>
+
+        <div class="why-us-footer mt-5">
+            <p class="final-motto">Orange English — это не просто курсы. <br><span>Это путь к новым возможностям.</span></p>
+        </div>
+    </div>
+</div>
+
+
+<footer class="container-fluid py-5">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-12 col-md-3 mb-3">
+                <h5>Orange English</h5>
+                <small class="d-block mb-3">© 2017–2025</small>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <h5>Навигация</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/about">О нас</a></li>
+                    <li><a href="/courses">Курсы</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h5>Действия</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/leveltest">Узнать уровень английского</a></li>
+                    <li><a href="/connect">Связаться с нами</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <h5>Информация</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">Политика конфиденциальности</a></li>
+                    <li><a href="#">Условия использования</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <h5>Контакты</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">Телефон</a></li>
+                    <li><a href="#">Email</a></li>
+                    <li><a href="#">Адреса филиалов</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>

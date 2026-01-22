@@ -1,0 +1,725 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1e1e1e !important; /* тёмно-серый фон */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Логотип */
+.navbar-brand {
+    color: #ff8c00 !important; /* оранжевый */
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* Ссылки */
+.navbar .nav-link {
+    color: #ff8c00 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Hover эффект */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Активная ссылка */
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Dropdown меню */
+.dropdown-menu {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Dropdown пункты */
+.dropdown-item {
+    color: #ff8c00;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Иконка бургера (мобилка) */
+.navbar-toggler {
+    border-color: #ff8c00;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #1a1a1a; /* тёмно-серый, как Navbar */
+    color: orange;
+}
+
+/* Заголовки в footer */
+footer h5 {
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Обычный текст */
+footer small {
+    color: orange;
+    opacity: 0.8;
+}
+
+/* Ссылки */
+footer a {
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #ffd27f !important;
+    text-decoration: underline;
+}
+
+/* SVG-иконка */
+footer svg {
+    stroke: orange;
+}
+
+/* Блок featurette */
+.featurette {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+/* Заголовок */
+.featurette-heading {
+    font-size: 2.8rem;      /* делаем заметно больше */
+    font-weight: 700;
+    color: orange;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+/* Вставка span внутри заголовка */
+.featurette-heading .text-body {
+    display: block;
+    font-size: 1.4rem;
+    color: #ffd27f;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* Основной текст */
+.featurette .lead {
+    font-size: 1.35rem;    /* увеличиваем текст */
+    line-height: 1.8;
+    color: orange;
+    max-width: 95%;
+}
+
+/* Общий блок */
+.featurette {
+    padding: 40px 0;
+}
+
+/* Заголовок */
+.featurette-heading {
+    font-size: 3rem;
+    font-weight: 800;
+    color: orange;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+
+
+/* Акцентный текст внутри заголовка */
+.featurette-heading .text-body {
+    display: block;
+    margin-top: 12px;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #ffd27f;
+    letter-spacing: 1px;
+}
+
+/* Основной текст */
+.featurette .lead {
+    font-size: 1.35rem;
+    line-height: 1.9;
+    color: #ffb347;
+    max-width: 90%;
+    font-weight: 400;
+}
+
+/* Лёгкий эффект "воздуха" */
+.featurette .lead::first-letter {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+
+
+/* Работа с логотипом */
+.logo-500 {
+    width: 500px !important;
+    height: 500px !important;
+
+    /* Сохраняет пропорции логотипа, чтобы он не сплющился */
+    object-fit: contain;
+
+    /* Если хочешь, чтобы логотип был на весь квадрат 500x500 (обрезая лишнее),
+       замени contain на cover */
+
+    border-radius: 20px; /* Можно добавить небольшое скругление */
+    transition: transform 0.5s ease;
+}
+
+/* Эффект при наведении на логотип */
+.logo-500:hover {
+    transform: rotate(5deg) scale(1.05);
+}
+
+/* Адаптивность для телефонов: чтобы на маленьком экране 500px не вылезали за край */
+@media (max-width: 768px) {
+    .logo-500 {
+        width: 300px !important;
+        height: 300px !important;
+    }
+}
+
+
+
+/* Рассказ о orange english, стили для самого ыерхнего текста */
+/* Стили для оранжевой секции */
+.featurette-orange {
+    background-color: orange !important; /* Яркий оранжевый фон */
+    padding: 60px 40px;                  /* Большие отступы внутри, чтобы текст "дышал" */
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* Делаем весь текст внутри белым */
+.featurette-orange h2,
+.featurette-orange .lead {
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1); /* Легкая тень для лучшей читаемости */
+}
+
+/* Уточняем жирность заголовка */
+.featurette-orange h2 {
+    font-weight: 800 !important;
+    margin-bottom: 20px;
+}
+
+/* Настраиваем параграф */
+.featurette-orange .lead {
+    font-size: 1.4rem;
+    font-weight: 500;
+    opacity: 1; /* Чтобы текст не был полупрозрачным */
+}
+
+/* Чтобы на мобильных устройствах картинка не прилипала к тексту */
+@media (max-width: 768px) {
+    .featurette-orange {
+        text-align: center; /* Центрируем текст на мобилках */
+        padding: 40px 20px;
+    }
+    .featurette-orange .col-md-5 {
+        margin-top: 30px;
+    }
+}
+
+
+
+/* Основной контейнер секции */
+.achievements-container {
+    background-color: #1e1e1e !important; /* Тёмный фон под Navbar */
+    border: 1px solid #333;
+    color: white;
+}
+
+/* Заголовок секции */
+.achievement-header {
+    color: orange;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Стили карточек с цифрами */
+.stat-card {
+    background: #25282b; /* Цвет как у твоих карточек */
+    padding: 30px 20px;
+    border-radius: 20px;
+    border-bottom: 5px solid orange; /* Акцентная линия снизу */
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-10px);
+    background: #2a2d31;
+    box-shadow: 0 10px 25px rgba(255, 165, 0, 0.2);
+}
+
+/* Иконки */
+.stat-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* Большие оранжевые цифры */
+.stat-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: orange;
+    margin-bottom: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Описание достижений */
+.stat-desc {
+    font-size: 1.1rem;
+    color: #cccccc;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Текст внизу секции */
+.achievement-footer p {
+    color: white;
+    opacity: 0.9;
+    border-top: 1px solid #444;
+    padding-top: 25px;
+    display: inline-block;
+}
+
+.achievement-footer strong {
+    color: orange;
+}
+
+/* Адаптивность: на мобилках чуть уменьшаем текст */
+@media (max-width: 768px) {
+    .stat-number {
+        font-size: 1.6rem;
+    }
+}
+
+
+/* Основной фон секции */
+.team-section {
+    background: linear-gradient(145deg, #1e1e1e, #25282b) !important;
+    border: 1px solid #333;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Заголовок */
+.team-title {
+    color: white;
+    line-height: 1.1;
+}
+
+.text-orange {
+    color: orange;
+}
+
+.team-subtitle {
+    color: #bbb;
+}
+
+/* Цитата внизу */
+.team-quote {
+    margin-top: 30px;
+    padding-left: 20px;
+    border-left: 4px solid orange;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: white;
+}
+
+/* Список особенностей */
+.team-features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Элемент списка */
+.team-feature-item {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px 25px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid transparent;
+}
+
+/* Эффект при наведении на пункт */
+.team-feature-item:hover {
+    background: rgba(255, 165, 0, 0.1);
+    border-color: rgba(255, 165, 0, 0.3);
+    transform: translateX(15px); /* Сдвиг вправо */
+    box-shadow: -5px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Иконки */
+.feature-icon {
+    font-size: 2.5rem;
+    min-width: 60px;
+    text-align: center;
+}
+
+/* Текст внутри элементов */
+.feature-content h3 {
+    color: orange;
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.feature-content p {
+    color: #ccc;
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .team-feature-item:hover {
+        transform: translateY(-5px); /* На мобилках лучше вверх, а не вбок */
+    }
+}
+
+
+/* Увеличиваем иконки, чтобы они соответствовали большому тексту */
+.feature-icon {
+    font-size: 3.5rem !important; /* Было 2.5rem */
+    min-width: 80px;
+}
+
+/* Заголовки преимуществ (например, "Личный подход") */
+.feature-content h3 {
+    color: orange;
+    font-size: 2rem !important;  /* Сделали значительно больше */
+    margin-bottom: 12px;
+    font-weight: 800;
+}
+
+/* Описания (тот самый текст, который ты просил увеличить) */
+.feature-content p {
+    color: #ffffff !important;   /* Чисто белый для четкости */
+    font-size: 1.5rem !important; /* Крупный, выразительный размер */
+    line-height: 1.4;
+    font-weight: 500;
+    margin: 0;
+    opacity: 0.95;
+}
+
+/* Немного увеличим отступы в самих плашках под новый размер текста */
+.team-feature-item {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 35px 40px !important; /* Сделали блоки "выше" и просторнее */
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    transition: all 0.4s ease;
+}
+
+/* На мобильных устройствах немного уменьшаем, чтобы текст не занимал весь экран */
+@media (max-width: 768px) {
+    .feature-content h3 {
+        font-size: 1.6rem !important;
+    }
+    .feature-content p {
+        font-size: 1.2rem !important;
+    }
+    .feature-icon {
+        font-size: 2.5rem !important;
+    }
+    .team-feature-item {
+        padding: 25px 20px !important;
+        flex-direction: column; /* Иконка над текстом для мобилок */
+        text-align: center;
+    }
+}
+
+
+
+/* Основной фон секции */
+.offers-section {
+    background-color: #1a1a1a !important;
+    border: 2px solid #333;
+}
+
+.main-title-orange {
+    color: orange;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Общие стили для блоков-контейнеров */
+.offer-box {
+    background: #25282b;
+    padding: 45px;
+    border-radius: 30px;
+    height: 100%;
+    border: 1px solid rgba(255, 165, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.offer-box:hover {
+    border-color: orange;
+    box-shadow: 0 0 30px rgba(255, 165, 0, 0.1);
+}
+
+/* Заголовки внутри блоков */
+.box-title {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+    border-left: 6px solid orange;
+    padding-left: 20px;
+}
+
+/* Стили списка для левой колонки */
+.offer-list {
+    list-style: none;
+    padding: 0;
+}
+
+.offer-list li {
+    color: white;
+    font-size: 1.8rem; /* Сделал текст крупным, как ты любишь */
+    font-weight: 500;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.offer-list li span {
+    color: orange;
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+
+/* Стили "Тегов" для правой колонки (Форматы) */
+.format-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tag-item {
+    background: orange;
+    color: #1e1e1e;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    transition: 0.3s;
+    cursor: default;
+}
+
+.tag-item:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .offer-box {
+        padding: 30px 20px;
+    }
+    .box-title {
+        font-size: 1.8rem;
+    }
+    .offer-list li {
+        font-size: 1.3rem;
+    }
+    .tag-item {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+    }
+}
+
+
+/* Основной контейнер миссии */
+.mission-section {
+    background: radial-gradient(circle at center, #25282b 0%, #1a1a1a 100%) !important;
+    padding: 100px 20px !important; /* Очень большие отступы для эффекта важности */
+    position: relative;
+}
+
+/* Иконка над заголовком */
+.mission-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* Заголовок */
+.mission-title {
+    color: orange;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 2.5rem !important;
+    opacity: 0.8;
+}
+
+/* Оболочка для текста с кавычками */
+.mission-content-wrapper {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Текст миссии (сделал максимально крупным) */
+.mission-text {
+    font-size: 2.8rem !important; /* Очень большой и мощный текст */
+    color: white;
+    font-weight: 700;
+    line-height: 1.3;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Выделение цветом внутри текста */
+.mission-text .highlight {
+    color: orange;
+    position: relative;
+    display: inline-block;
+}
+
+/* Кавычки */
+.quote-mark {
+    position: absolute;
+    font-size: 10rem;
+    color: orange;
+    opacity: 0.2;
+    font-family: serif;
+    line-height: 1;
+}
+
+.quote-mark.open {
+    top: -50px;
+    left: -60px;
+}
+
+.quote-mark.close {
+    bottom: -90px;
+    right: -60px;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    .mission-text {
+        font-size: 1.6rem !important;
+    }
+    .quote-mark {
+        display: none; /* Убираем огромные кавычки на телефонах */
+    }
+    .mission-section {
+        padding: 60px 20px !important;
+    }
+}
+
+
+/* Основной фон с глубоким темным цветом */
+.why-us-section {
+    background-color: #121212 !important;
+    border-top: 4px solid orange;
+    overflow: hidden;
+}
+
+.text-orange {
+    color: orange;
+}
+
+/* Оболочка для шагов */
+.steps-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+}
+
+/* Общий стиль для "ступеньки" */
+.step-item {
+    background: linear-gradient(90deg, #25282b 0%, #1e1e1e 100%);
+    padding: 25px 40px;
+    border-radius: 50px 10px 50px 10px; /* Асимметричные углы */
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: fit-content;
+    border-left: 5px solid orange;
+    transition: all 0.3s ease;
+
+    /* Текст внутри */
+    color: white;
+    font-size: 1.8rem; /* Крупный размер */
+    font-weight: 600;
+}
+
+.step-item:hover {
+    transform: scale(1.03) translateX(10px);
+    background: linear-gradient(90deg, orange 0%, #ff8c00 100%);
+    color: #1e1e1e;
+}
+
+.step-icon {
+    font-size: 2.5rem;
+}
+
+/* Эффект лестницы (сдвигаем каждый следующий пункт) */
+.step-2 { margin-left: 30px; }
+.step-3 { margin-left: 60px; }
+.step-4 { margin-left: 90px; }
+
+/* Финальный слоган */
+.why-us-footer {
+    border-top: 1px solid #333;
+    padding-top: 40px;
+}
+
+.final-motto {
+    font-size: 2rem;
+    color: white;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.final-motto span {
+    color: orange;
+    text-transform: uppercase;
+    font-size: 2.2rem;
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 992px) {
+    .step-item {
+        margin-left: 0 !important; /* Убираем лестницу на мобилках */
+        width: 100%;
+        font-size: 1.4rem;
+        border-radius: 15px;
+    }
+    .final-motto {
+        font-size: 1.5rem;
+    }
+}

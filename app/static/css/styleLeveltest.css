@@ -1,0 +1,216 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1e1e1e !important; /* тёмно-серый фон */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Логотип */
+.navbar-brand {
+    color: #ff8c00 !important; /* оранжевый */
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* Ссылки */
+.navbar .nav-link {
+    color: #ff8c00 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Hover эффект */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Активная ссылка */
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Dropdown меню */
+.dropdown-menu {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Dropdown пункты */
+.dropdown-item {
+    color: #ff8c00;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Иконка бургера (мобилка) */
+.navbar-toggler {
+    border-color: #ff8c00;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #1a1a1a; /* тёмно-серый, как Navbar */
+    color: orange;
+}
+
+/* Заголовки в footer */
+footer h5 {
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Обычный текст */
+footer small {
+    color: orange;
+    opacity: 0.8;
+}
+
+/* Ссылки */
+footer a {
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #ffd27f !important;
+    text-decoration: underline;
+}
+
+/* SVG-иконка */
+footer svg {
+    stroke: orange;
+}
+
+
+
+
+/* Переменные для удобства */
+:root {
+    --bg-card: #1e1e1e;
+    --accent: orange;
+    --text-muted: #b0b0b0;
+}
+
+.text-orange { color: var(--accent); }
+.text-gray { color: var(--text-muted); }
+
+/* Карточка вопроса */
+.question-card {
+    background: var(--bg-card);
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 35px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.question-card:hover {
+    border-color: rgba(255, 165, 0, 0.3);
+}
+
+.question-number {
+    color: var(--accent);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.question-text {
+    color: white;
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+}
+
+/* Стилизация вариантов ответов */
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-container {
+    display: block;
+    position: relative;
+    padding: 15px 20px 15px 55px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: #eee;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Скрываем стандартный радио-инпут */
+.option-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Кастомный чекбокс (кружок) */
+.checkmark {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    height: 20px;
+    width: 20px;
+    background-color: transparent;
+    border: 2px solid #555;
+    border-radius: 50%;
+}
+
+/* Эффект при наведении на вариант */
+.option-container:hover {
+    background: rgba(255, 165, 0, 0.05);
+    border-color: var(--accent);
+}
+
+/* Состояние, когда вариант выбран */
+.option-container input:checked ~ .checkmark {
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+.option-container input:checked {
+    background: rgba(255, 165, 0, 0.1);
+}
+
+/* Кнопка завершения теста */
+.btn-test-submit {
+    background: var(--accent);
+    color: #121212;
+    border: none;
+    padding: 18px 50px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    border-radius: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(255, 165, 0, 0.2);
+}
+
+.btn-test-submit:hover {
+    background: #ffcc00;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(255, 165, 0, 0.3);
+}

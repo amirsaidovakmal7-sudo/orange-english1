@@ -1,0 +1,296 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1e1e1e !important; /* тёмно-серый фон */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Логотип */
+.navbar-brand {
+    color: #ff8c00 !important; /* оранжевый */
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* Ссылки */
+.navbar .nav-link {
+    color: #ff8c00 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Hover эффект */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Активная ссылка */
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Dropdown меню */
+.dropdown-menu {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Dropdown пункты */
+.dropdown-item {
+    color: #ff8c00;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Иконка бургера (мобилка) */
+.navbar-toggler {
+    border-color: #ff8c00;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a; /* тёмно-серый, как Navbar */
+    color: orange;
+}
+
+/* Заголовки в footer */
+footer h5 {
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Обычный текст */
+footer small {
+    color: orange;
+    opacity: 0.8;
+}
+
+/* Ссылки */
+footer a {
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #ffd27f !important;
+    text-decoration: underline;
+}
+
+/* SVG-иконка */
+footer svg {
+    stroke: orange;
+}
+
+
+
+/* Заголовок страницы */
+.section-title {
+    color: white;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Сама карточка */
+.course-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    border-color: orange;
+    box-shadow: 0 15px 30px rgba(255, 140, 0, 0.15);
+}
+
+/* Картинка и цена */
+.course-img-wrapper {
+    position: relative;
+    height: 700px;
+    width: 450px
+}
+
+.course-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.course-price-tag {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background: orange;
+    color: #121212;
+    padding: 5px 15px;
+    font-weight: 800;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Контент внутри */
+.course-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.course-title {
+    color: orange;
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.course-description {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* Инфо-сетка (Время) */
+.course-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 12px;
+}
+
+.info-item {
+    font-size: 0.85rem;
+    color: #eee;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Теги уровней */
+.course-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.tag-level, .tag-format {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: #2a2a2a;
+    color: orange;
+    border: 1px solid rgba(255, 165, 0, 0.2);
+}
+
+/* Кнопка записи */
+.btn-enroll {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: orange;
+    color: #121212 !important;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-enroll:hover {
+    background: #ffcc00;
+    letter-spacing: 1px;
+}
+
+
+/* Заголовок курса — теперь крупнее и заметнее */
+.course-title {
+    color: orange;
+    font-weight: 800;
+    font-size: 1.8rem; /* Увеличили с 1.4rem */
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+/* Основное описание курса */
+.course-description {
+    color: #d0d0d0; /* Сделали чуть светлее для контраста */
+    font-size: 1.15rem; /* Увеличили с 0.95rem */
+    line-height: 1.6; /* Увеличили межстрочный интервал */
+    margin-bottom: 25px;
+}
+
+/* Цена на карточке */
+.course-price-tag {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: orange;
+    color: #121212;
+    padding: 8px 20px; /* Больше отступов */
+    font-weight: 900;
+    font-size: 1.2rem; /* Увеличили шрифт цены */
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Блок с временем и длительностью */
+.info-item {
+    font-size: 1.05rem; /* Увеличили с 0.85rem */
+    color: #ffffff;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-icon {
+    font-size: 1.3rem; /* Иконки тоже стали чуть больше */
+}
+
+/* Теги уровней и форматов */
+.tag-level, .tag-format {
+    font-size: 0.95rem; /* Увеличили с 0.75rem */
+    padding: 6px 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    background: rgba(255, 165, 0, 0.1);
+    color: orange;
+    border: 1px solid rgba(255, 165, 0, 0.3);
+}
+
+/* Текст на кнопке */
+.btn-enroll {
+    font-size: 1.2rem; /* Увеличили размер текста кнопки */
+    padding: 15px;
+    letter-spacing: 1.5px;
+}
+
+/* Главный заголовок страницы */
+.section-title {
+    font-size: 3.5rem; /* Большой эффектный заголовок */
+    margin-bottom: 50px;
+}
+
+
+

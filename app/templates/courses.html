@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Доступные курсы</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    {% load static %}
+    <link rel="stylesheet" href="/static/css/styleCourses.css">
+</head>
+<body class="bg bg-dark">
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">Orange English</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+                aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="/">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/about">О нас</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="/courses">Доступные курсы</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Действие
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/leveltest">Узнать свой уровень английского</a></li>
+                        <li><a class="dropdown-item" href="/connect">Связаться с нами</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="container py-5">
+    <h2 class="section-title mb-5">Доступные <span class="badge-orange">Курсы</span></h2>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        {% for c in courses %}
+        <div class="col">
+            <div class="course-card h-100">
+                <div class="course-img-wrapper">
+                    <img src="{{ c.course_photo.url }}" class="course-img" alt="{{ c }}">
+                    <div class="course-price-tag">{{ c.course_price }} сум</div>
+                </div>
+
+                <div class="course-body">
+                    <h3 class="course-title">{{ c }}</h3>
+                    <p class="course-description">{{ c.course_description }}</p>
+
+                    <div class="course-info-grid">
+                        <div class="info-item">
+                            <span class="info-icon">🕒</span>
+                            <span>{{ c.course_time_start|time:"H:i" }} - {{ c.course_teme_finish|time:"H:i" }}</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">⏳</span>
+                            <span>{{ c.course_duration }} мин</span>
+                        </div>
+                    </div>
+
+                    <div class="course-tags">
+                        <span class="tag-level">📊 {{ c.course_level }}</span>
+                        <span class="tag-format">💻 {{ c.course_format }}</span>
+                    </div>
+
+                    <div class="course-footer mt-auto">
+                        <a href="/connect" class="btn-enroll">Записаться на курс</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+
+<footer class="container-fluid py-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-12 col-md-3 mb-3">
+        <h5>Orange English</h5>
+        <small class="d-block mb-3">© 2017–2025</small>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h5>Навигация</h5>
+        <ul class="list-unstyled">
+          <li><a href="/">Главная</a></li>
+          <li><a href="/about">О нас</a></li>
+          <li><a href="/courses">Курсы</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h5>Действия</h5>
+        <ul class="list-unstyled">
+          <li><a href="/leveltest">Узнать уровень английского</a></li>
+          <li><a href="/connect">Связаться с нами</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h5>Информация</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Политика конфиденциальности</a></li>
+          <li><a href="#">Условия использования</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h5>Контакты</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Телефон</a></li>
+          <li><a href="#">Email</a></li>
+          <li><a href="#">Адреса филиалов</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>

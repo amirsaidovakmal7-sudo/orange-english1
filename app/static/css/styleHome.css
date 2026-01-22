@@ -1,0 +1,631 @@
+/* Карусель — 100% ширины */
+#carouselExampleDark {
+    width: 100%;
+}
+
+#carouselExampleDark .carousel-item {
+    position: relative;
+    width: 100%;
+    height: 80vh;      /* ← БЫЛО 60vh */
+    min-height: 700px; /* ← БЫЛО 400px */
+}
+
+/* Картинка как фон */
+#carouselExampleDark .carousel-item img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* фон заполняет блок */
+    z-index: 1;
+}
+
+/* Текст поверх картинки */
+#carouselExampleDark .carousel-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 20%;
+}
+
+/* Кнопки поверх картинки */
+#carouselExampleDark .carousel-control-prev,
+#carouselExampleDark .carousel-control-next {
+    z-index: 3;
+}
+
+/* Заголовок слайда */
+#carouselExampleDark .carousel-caption h5 {
+    color: orange;                  /* оранжевый цвет */
+    font-size: 3rem;                /* крупный заголовок */
+    font-weight: 700;               /* жирный */
+    font-family: 'Arial', sans-serif; /* можно заменить на любой красивый шрифт */
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.5); /* тень для читаемости */
+}
+
+/* Текст слайда */
+#carouselExampleDark .carousel-caption p {
+    color: orange;                  /* оранжевый цвет */
+    font-size: 1.5rem;              /* немного крупнее обычного */
+    font-family: 'Arial', sans-serif;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+/* Для маленьких экранов делаем чуть меньше */
+@media (max-width: 768px) {
+    #carouselExampleDark .carousel-caption h5 {
+        font-size: 2rem;
+    }
+    #carouselExampleDark .carousel-caption p {
+        font-size: 1rem;
+    }
+}
+
+/* Сделать стрелки карусели белыми */
+#carouselExampleDark .carousel-control-prev-icon,
+#carouselExampleDark .carousel-control-next-icon {
+    filter: invert(100%);
+}
+
+/* Делаем индикаторы карусели белыми */
+#carouselExampleDark .carousel-indicators button {
+    background-color: white; /* белые кружочки */
+}
+
+#carouselExampleDark .carousel-indicators .active {
+    background-color: white; /* белый кружок для активного слайда */
+}
+
+/* Navbar текст оранжевый и красивый шрифт */
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: orange !important;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+/* Цвет при наведении */
+.navbar .nav-link:hover {
+    color: darkorange !important;
+}
+
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1e1e1e !important; /* тёмно-серый фон */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Логотип */
+.navbar-brand {
+    color: #ff8c00 !important; /* оранжевый */
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* Ссылки */
+.navbar .nav-link {
+    color: #ff8c00 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Hover эффект */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Активная ссылка */
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Dropdown меню */
+.dropdown-menu {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Dropdown пункты */
+.dropdown-item {
+    color: #ff8c00;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Иконка бургера (мобилка) */
+.navbar-toggler {
+    border-color: #ff8c00;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+.col-sm-6 {
+    margin: 30px;
+    width: 700px
+
+}
+.card{
+    background-color: #25282b;
+    width: 800px;
+}
+
+/* ===== БЛОК "ПОЧЕМУ ИМЕННО МЫ?" ===== */
+#featured-3 {
+    background-color: #8b0000; /* тёмно-красный */
+    border-radius: 16px;
+}
+
+/* Главный заголовок */
+#featured-3 h2 {
+    color: orange !important;
+    border-color: orange;
+    font-weight: 700;
+}
+
+/* 🔥 КЛЮЧЕВОЕ ИСПРАВЛЕНИЕ */
+#featured-3 .text-body-emphasis {
+    color: orange !important;
+}
+
+/* Обычный текст */
+#featured-3 p {
+    color: orange;
+    line-height: 1.6;
+}
+
+/* Линия */
+#featured-3 hr {
+    border-color: orange;
+}
+
+/* Меняем положение фотки */
+.photo-colonum {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo-colonum img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Карточка */
+.card {
+    background-color: #102a44; /* тёмно-синий фон */
+    border: none;
+    border-radius: 14px;
+}
+
+/* Заголовок */
+.card-title {
+    color: orange;
+    font-weight: 700;
+}
+
+/* Подзаголовок */
+.card-subtitle {
+    color: orange !important; /* перебиваем Bootstrap */
+    opacity: 0.8;
+}
+
+/* Основной текст */
+.card-text {
+    color: white;
+    line-height: 1.6;
+}
+
+/* Заголовок "Доступные Филлиалы" */
+h1 {
+    margin-left: 40px;              /* сдвиг вправо */
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: orange;
+}
+
+/* Бейдж */
+h1 .badge {
+    background-color: #102a44;
+    color: orange;
+    font-size: 0.8em;
+    padding: 6px 12px;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin: 40px;
+}
+
+/* Увеличиваем ширину и сдвигаем карточку */
+.card {
+    width: 88rem !important; /* было 18rem → стало больше */
+    margin-left: 40px;       /* сдвиг вправо */
+}
+
+.card {
+    max-width: 100%;
+    width: 26rem;
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+
+
+/* Footer */
+footer {
+    background-color: #1a1a1a; /* тёмно-серый, как Navbar */
+    color: orange;
+}
+
+/* Заголовки в footer */
+footer h5 {
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Обычный текст */
+footer small {
+    color: orange;
+    opacity: 0.8;
+}
+
+/* Ссылки */
+footer a {
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #ffd27f !important;
+    text-decoration: underline;
+}
+
+/* SVG-иконка */
+footer svg {
+    stroke: orange;
+}
+
+
+/* === СТИЛИ ДЛЯ ЗЕЛЕНОЙ КАРТОЧКИ ОБУЧЕНИЯ === */
+
+/* === ЗЕЛЕНАЯ КАРТОЧКА ПО ЦЕНТРУ С БЕЛЫМ ТЕКСТОМ === */
+
+/* === ЗЕЛЕНАЯ КАРТОЧКА С УВЕЛИЧЕННЫМ ТЕКСТОМ === */
+
+/* === ШИРОКАЯ ЗЕЛЕНАЯ КАРТОЧКА ПО ЦЕНТРУ === */
+
+.card-promo {
+    background-color: #157347 !important;
+    border: 2px solid #1e1e1e !important;
+    display: block;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+    /* УВЕЛИЧЕННАЯ ШИРИНА */
+    max-width: 850px; /* Было 550px, теперь карточка стала солиднее */
+    width: 95%;      /* Чтобы на маленьких экранах она не вылезала за края */
+
+    color: white !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); /* Чуть усилил тень для объема */
+    border-radius: 15px; /* Скруглим углы для современного вида */
+    overflow: hidden;    /* Чтобы фон шапки не вылезал за скругления */
+}
+
+/* 1. Заголовок "Обучение" (Шапка) */
+.card-promo .card-header {
+    background-color: #0f5132;
+    text-align: center;
+    font-weight: 800;
+    font-size: 2rem;      /* Еще чуть-чуть увеличил */
+    padding: 20px;        /* Больше отступов */
+    color: white !important;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Внутренняя часть карточки */
+.card-promo .card-body {
+    padding: 40px;        /* Добавил простора внутри широкой карточки */
+}
+
+/* 2. Заголовок внутри */
+.card-promo .card-title {
+    color: white !important;
+    font-size: 2.5rem;    /* Крупный текст для широкой карточки */
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* 3. Основной текст */
+.card-promo .card-text {
+    color: white !important;
+    font-size: 1.6rem;    /* Крупный читабельный шрифт */
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Кнопка */
+.btn-warning-custom {
+    background-color: orange;
+    color: #1e1e1e;
+    border: none;
+    font-weight: 800;
+    font-size: 1.4rem;    /* Крупная кнопка */
+    padding: 15px 30px;
+    width: auto;          /* Кнопка теперь не на всю ширину, а по размеру текста */
+    min-width: 300px;     /* Но достаточно заметная */
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-warning-custom:hover {
+    background-color: #ffcc00;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 165, 0, 0.4);
+}
+
+
+
+/* Заголовок секции */
+.section-title {
+    color: white;
+    font-weight: 800;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.badge-orange {
+    background-color: orange;
+    color: #121212;
+    padding: 5px 15px;
+    border-radius: 8px;
+    font-size: 0.9em;
+}
+
+/* Сетка филиалов */
+.branches-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+/* Стиль карточки */
+.branch-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.branch-card:hover {
+    transform: translateY(-10px);
+    border-color: orange;
+    box-shadow: 0 10px 30px rgba(255, 165, 0, 0.1);
+}
+
+/* Иконка и текст */
+.branch-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.branch-name {
+    color: orange;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.branch-location {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.branch-desc {
+    color: #eee;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.branch-desc strong {
+    color: orange;
+    display: block;
+    margin-top: 10px;
+}
+
+
+
+/* Контейнер карточки */
+.feature-card {
+    position: relative;
+    background: linear-gradient(145deg, #1e1e1e, #161616); /* Градиент вместо плоского фона */
+    border: 1px solid rgba(255, 140, 0, 0.15); /* Очень тонкая оранжевая рамка */
+    border-radius: 24px;
+    padding: 40px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 1;
+}
+
+/* Эффект свечения при наведении */
+.feature-card:hover {
+    transform: translateY(-12px);
+    border-color: orange;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 140, 0, 0.1);
+}
+
+/* Иконка в круге */
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 165, 0, 0.1);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    border: 1px solid rgba(255, 165, 0, 0.3);
+}
+
+/* Заголовки */
+.feature-card h3 {
+    color: orange;
+    font-weight: 800;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+/* Текст */
+.feature-card p {
+    color: #b0b0b0; /* Мягкий серый для чтения */
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Кнопка нового стиля */
+.main-action-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: orange;
+    color: #121212 !important;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.main-action-btn:hover {
+    background-color: #ffcc00;
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.4);
+    transform: scale(1.05);
+}
+
+/* Фоновый блик внутри карточки (дизайнерская фишка) */
+.card-glow {
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 140, 0, 0.05) 0%, transparent 70%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Контейнер для фото */
+.photo-wrapper {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 140, 0, 0.2);
+}
+
+/* Сама фотография */
+.side-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Легкий зум при наведении на фото */
+.photo-wrapper:hover .side-photo {
+    transform: scale(1.03);
+}
+
+/* Адаптивность для мобилок: на маленьких экранах фото уйдет под карточки */
+@media (max-width: 991px) {
+    .photo-wrapper {
+        margin-top: 30px;
+    }
+}
+
+/* Убедимся, что flex-column работает правильно */
+.gap-4 {
+    gap: 1.5rem !important;
+}
+
+
+/* Общий контейнер секции */
+#why-us-section {
+    background: transparent;
+    padding: 60px 20px;
+}
+
+/* Главный заголовок секции */
+.main-accent-title {
+    color: white !important;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 3px solid orange !important;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* Карточка преимущества */
+.advantage-card {
+    padding: 20px;
+    transition: all 0.3s ease;
+    border-radius: 15px;
+}
+
+.advantage-card:hover {
+    background: rgba(255, 165, 0, 0.05); /* Легкий оранжевый отсвет при наведении */
+}
+
+/* Иконка */
+.advantage-icon {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* Заголовок внутри преимущества */
+.advantage-h3 {
+    color: orange !important;
+    font-weight: 700;
+    font-size: 1.5rem !important;
+    margin-bottom: 15px;
+}
+
+/* Текст описания */
+.advantage-p {
+    color: #b0b0b0 !important;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Убираем стандартные HR, чтобы не перегружать дизайн */
+#why-us-section hr {
+    display: none;
+}
+
+
+
