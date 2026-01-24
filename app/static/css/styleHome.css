@@ -1,79 +1,4 @@
-/* Карусель — 100% ширины */
-#carouselExampleDark {
-    width: 100%;
-}
 
-#carouselExampleDark .carousel-item {
-    position: relative;
-    width: 100%;
-    height: 80vh;      /* ← БЫЛО 60vh */
-    min-height: 700px; /* ← БЫЛО 400px */
-}
-
-/* Картинка как фон */
-#carouselExampleDark .carousel-item img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;    /* фон заполняет блок */
-    z-index: 1;
-}
-
-/* Текст поверх картинки */
-#carouselExampleDark .carousel-caption {
-    position: absolute;
-    z-index: 2;
-    bottom: 20%;
-}
-
-/* Кнопки поверх картинки */
-#carouselExampleDark .carousel-control-prev,
-#carouselExampleDark .carousel-control-next {
-    z-index: 3;
-}
-
-/* Заголовок слайда */
-#carouselExampleDark .carousel-caption h5 {
-    color: orange;                  /* оранжевый цвет */
-    font-size: 3rem;                /* крупный заголовок */
-    font-weight: 700;               /* жирный */
-    font-family: 'Arial', sans-serif; /* можно заменить на любой красивый шрифт */
-    text-shadow: 2px 2px 6px rgba(0,0,0,0.5); /* тень для читаемости */
-}
-
-/* Текст слайда */
-#carouselExampleDark .carousel-caption p {
-    color: orange;                  /* оранжевый цвет */
-    font-size: 1.5rem;              /* немного крупнее обычного */
-    font-family: 'Arial', sans-serif;
-    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
-}
-
-/* Для маленьких экранов делаем чуть меньше */
-@media (max-width: 768px) {
-    #carouselExampleDark .carousel-caption h5 {
-        font-size: 2rem;
-    }
-    #carouselExampleDark .carousel-caption p {
-        font-size: 1rem;
-    }
-}
-
-/* Сделать стрелки карусели белыми */
-#carouselExampleDark .carousel-control-prev-icon,
-#carouselExampleDark .carousel-control-next-icon {
-    filter: invert(100%);
-}
-
-/* Делаем индикаторы карусели белыми */
-#carouselExampleDark .carousel-indicators button {
-    background-color: white; /* белые кружочки */
-}
-
-#carouselExampleDark .carousel-indicators .active {
-    background-color: white; /* белый кружок для активного слайда */
-}
 
 /* Navbar текст оранжевый и красивый шрифт */
 .navbar .navbar-brand,
@@ -626,6 +551,454 @@ footer svg {
 #why-us-section hr {
     display: none;
 }
+
+
+
+
+/* Общий контейнер карусели */
+.carousel-image-container {
+    height: 600px; /* Фиксированная высота для порядка */
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-image-container img {
+    height: 100%;
+    object-fit: cover; /* Чтобы картинка не растягивалась */
+}
+
+/* Затемнение поверх картинки */
+.carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(18,18,18,0.9) 100%);
+}
+
+/* Текст на слайдах */
+.carousel-caption {
+    bottom: 15% !important;
+    text-align: left !important;
+    left: 10% !important;
+    right: 10% !important;
+}
+
+.carousel-caption h5 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: white;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+    color: #ccc;
+    max-width: 600px;
+}
+
+/* Индикаторы (полоски снизу) */
+.custom-indicators button {
+    width: 40px !important;
+    height: 4px !important;
+    background-color: rgba(255, 165, 0, 0.3) !important;
+    border: none !important;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.custom-indicators button.active {
+    background-color: orange !important;
+    width: 60px !important;
+}
+
+
+
+/* Кнопка внутри слайда */
+.btn-carousel-orange {
+    display: inline-block;
+    padding: 12px 30px;
+    background: orange;
+    color: #121212 !important;
+    text-decoration: none;
+    font-weight: 800;
+    border-radius: 12px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-carousel-orange:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.4);
+}
+
+/* Анимации текста */
+.active .animate-up {
+    animation: fadeInUp 0.8s both;
+}
+.active .animate-down {
+    animation: fadeInUp 1s both 0.2s;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .carousel-image-container { height: 400px; }
+    .carousel-caption h5 { font-size: 2rem; }
+    .carousel-caption { text-align: center !important; }
+}
+
+/* Увеличиваем высоту слайдера */
+.carousel-image-container {
+    height: 800px; /* Увеличено для масштабности */
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-image-container img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+/* 1. Настройка высоты карусели */
+.carousel-inner,
+.carousel-item,
+.carousel-image-container {
+    height: 800px !important; /* Строго одна высота для всего */
+}
+
+.carousel-image-container img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* 2. Контроллеры (область клика) */
+.custom-ctrl {
+    top: 0;
+    bottom: 0;
+    height: 100%; /* Растягиваем на всю высоту карусели */
+    width: 10% !important;
+    display: flex !important;
+    align-items: center !important; /* Центрирует круг по вертикали */
+    justify-content: center !important;
+    opacity: 1 !important;
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* 3. Оранжевый/прозрачный круг */
+.ctrl-circle {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+
+    /* Использование Grid для идеальной центровки символа */
+    display: grid !important;
+    place-items: center !important;
+
+    color: white;
+    font-size: 2.5rem;
+    font-family: Arial, sans-serif; /* Меняем шрифт для стрелок, чтобы не было "хвостов" */
+
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Убираем все старые трансформации и отступы */
+    padding: 0 !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+}
+
+/* 4. Корректировка самих символов (индивидуально для лево/право) */
+/* В шрифтах символы стрелок часто смещены вбок, правим это: */
+.carousel-control-prev .ctrl-circle {
+    padding-right: 5px !important; /* Сдвигаем ‹ чуть левее в центр */
+}
+
+.carousel-control-next .ctrl-circle {
+    padding-left: 5px !important; /* Сдвигаем › чуть правее в центр */
+}
+
+/* 5. Эффекты при наведении */
+.custom-ctrl:hover .ctrl-circle {
+    background: orange;
+    color: #121212;
+    border-color: orange;
+    box-shadow: 0 0 30px rgba(255, 165, 0, 0.5);
+    transform: scale(1.1);
+}
+
+/* Позиционирование индикаторов (страниц) НА фото */
+.custom-indicators {
+    bottom: 40px !important; /* Поднимаем их чуть выше края */
+    z-index: 15;
+}
+
+.custom-indicators button {
+    width: 50px !important;
+    height: 5px !important;
+    background-color: rgba(255, 255, 255, 0.3) !important;
+    border: none !important;
+    margin: 0 5px !important;
+    transition: all 0.4s ease;
+}
+
+.custom-indicators button.active {
+    background-color: orange !important;
+    width: 80px !important;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.8);
+}
+
+/* Текст теперь тоже выше */
+.carousel-caption {
+    bottom: 120px !important;
+    z-index: 10;
+}
+
+
+
+/* Основной контейнер коробки */
+.promo-box {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 30px;
+    padding: 50px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    transition: all 0.4s ease;
+}
+
+.promo-box:hover {
+    border-color: orange;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 165, 0, 0.1);
+}
+
+/* Контент внутри */
+.promo-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.promo-text-side {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Маленькая надпись над заголовком */
+.promo-badge {
+    color: orange;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.promo-title {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.promo-subtitle {
+    color: #b0b0b0;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Кнопка действия */
+.btn-promo-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background: orange;
+    color: #121212 !important;
+    text-decoration: none;
+    padding: 18px 40px;
+    border-radius: 15px;
+    font-weight: 800;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-promo-action:hover {
+    transform: scale(1.05);
+    background: #ffcc00;
+    box-shadow: 0 10px 30px rgba(255, 165, 0, 0.4);
+}
+
+.btn-promo-action .arrow {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.btn-promo-action:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* Декоративное пятно света внутри карточки */
+.promo-bg-glow {
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 165, 0, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .promo-content {
+        text-align: center;
+        justify-content: center;
+    }
+    .promo-text-side {
+        margin-bottom: 20px;
+    }
+}
+
+
+
+/* Сетка учителей */
+.teachers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Карточка учителя */
+.teacher-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.teacher-card:hover {
+    transform: translateY(-15px);
+    border-color: orange;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Фотография и бейдж опыта */
+.teacher-img-wrapper {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+}
+
+.teacher-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.teacher-card:hover .teacher-img {
+    transform: scale(1.1);
+}
+
+.experience-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: orange;
+    color: #121212;
+    padding: 6px 15px;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    box-shadow: 0 5px 15px rgba(255, 165, 0, 0.3);
+}
+
+/* Информация */
+.teacher-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.teacher-name {
+    color: white;
+    font-weight: 800;
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.teacher-spec {
+    color: orange;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.teacher-bio {
+    color: #b0b0b0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    height: 60px; /* Чтобы текст был одной высоты */
+}
+
+/* Достижения (теги) */
+.achievements {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.ach-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #eee;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.teacher-img {
+    width: 400px;  /* Жесткая ширина */
+    height: 600px; /* Жесткая высота */
+    object-fit: cover; /* Ключевое свойство: оно обрежет лишнее, не растягивая лицо */
+    object-position: center; /* Центрирует лицо, если фото слишком широкое */
+    display: block;
+}
+
+.teacher-img-wrapper {
+    width: 400px;
+    height: 600px;
+    overflow: hidden; /* Всё, что не влезло — спрячется */
+    border-radius: 20px; /* Чтобы углы были скругленными */
+}
+
 
 
 

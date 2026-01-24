@@ -1,0 +1,210 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1e1e1e !important; /* тёмно-серый фон */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Логотип */
+.navbar-brand {
+    color: #ff8c00 !important; /* оранжевый */
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* Ссылки */
+.navbar .nav-link {
+    color: #ff8c00 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Hover эффект */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Активная ссылка */
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Dropdown меню */
+.dropdown-menu {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Dropdown пункты */
+.dropdown-item {
+    color: #ff8c00;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Иконка бургера (мобилка) */
+.navbar-toggler {
+    border-color: #ff8c00;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a; /* тёмно-серый, как Navbar */
+    color: orange;
+}
+
+/* Заголовки в footer */
+footer h5 {
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Обычный текст */
+footer small {
+    color: orange;
+    opacity: 0.8;
+}
+
+/* Ссылки */
+footer a {
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #ffd27f !important;
+    text-decoration: underline;
+}
+
+/* SVG-иконка */
+footer svg {
+    stroke: orange;
+}
+
+
+/* Карточка формы */
+.contact-form-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    padding: 50px 40px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.contact-title {
+    color: white;
+    font-weight: 800;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.contact-subtitle {
+    color: #b0b0b0;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Группы ввода */
+.input-group-custom {
+    margin-bottom: 20px;
+}
+
+.input-group-custom label {
+    display: block;
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 8px;
+    margin-left: 5px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.input-group-custom input,
+.input-group-custom textarea {
+    width: 100%;
+    background: #121212;
+    border: 1px solid #444;
+    border-radius: 15px;
+    padding: 15px 20px;
+    color: white;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+/* Эффект при клике на поле */
+.input-group-custom input:focus,
+.input-group-custom textarea:focus {
+    outline: none;
+    border-color: orange;
+    background: #1a1a1a;
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.1);
+}
+
+/* Кнопка отправки */
+.btn-send {
+    width: 100%;
+    /* Сделали начальные цвета светлее: от золотистого к насыщенному оранжевому */
+    background: linear-gradient(135deg, #ffb347 0%, #ff8c00 100%);
+    color: #121212 !important;
+    border: none;
+    padding: 18px;
+    border-radius: 16px;
+    font-weight: 850;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    cursor: pointer;
+    /* Тень тоже стала чуть прозрачнее и светлее */
+    box-shadow: 0 4px 15px rgba(255, 179, 71, 0.25);
+}
+
+.btn-send:hover {
+    transform: translateY(-5px) scale(1.02);
+    /* На ховере кнопка уходит почти в желто-золотой */
+    background: linear-gradient(135deg, #ffc46d 0%, #ffb347 100%);
+    box-shadow:
+        0 0 25px rgba(255, 179, 71, 0.4),
+        0 0 50px rgba(255, 140, 0, 0.2),
+        0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Блик оставляем, он на светлом фоне будет смотреться еще эффектнее */
+.btn-send::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 25%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.4); /* Блик стал ярче */
+    transform: rotate(30deg);
+    transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+    z-index: -1;
+    opacity: 0;
+}
+
+.btn-send:hover::after {
+    left: 120%;
+    opacity: 1;
+}
+
+.btn-send:active {
+    transform: translateY(-2px) scale(0.98);
+}

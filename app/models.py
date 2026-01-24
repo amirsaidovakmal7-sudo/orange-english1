@@ -76,3 +76,7 @@ class Right_answer(models.Model):
         return self.question_right_answer
 
 
+class User_answers(models.Model):
+    question = models.ForeignKey(Question, on_delete=models.CASCADE)
+    add_time = models.DateTimeField(auto_now_add=True)
+

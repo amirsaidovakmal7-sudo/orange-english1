@@ -1,0 +1,239 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1e1e1e !important; /* тёмно-серый фон */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Логотип */
+.navbar-brand {
+    color: #ff8c00 !important; /* оранжевый */
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* Ссылки */
+.navbar .nav-link {
+    color: #ff8c00 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Hover эффект */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Активная ссылка */
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Dropdown меню */
+.dropdown-menu {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Dropdown пункты */
+.dropdown-item {
+    color: #ff8c00;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Иконка бургера (мобилка) */
+.navbar-toggler {
+    border-color: #ff8c00;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a; /* тёмно-серый, как Navbar */
+    color: orange;
+}
+
+/* Заголовки в footer */
+footer h5 {
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Обычный текст */
+footer small {
+    color: orange;
+    opacity: 0.8;
+}
+
+/* Ссылки */
+footer a {
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #ffd27f !important;
+    text-decoration: underline;
+}
+
+/* SVG-иконка */
+footer svg {
+    stroke: orange;
+}
+
+
+/* Фоновая секция для всей страницы (если нужно) */
+.legal-page-wrapper {
+    background-color: #121212;
+    min-height: 100vh;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* Основной контейнер-карточка */
+.privacy-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 30px;
+    padding: 60px;
+    color: #e0e0e0;
+    line-height: 1.8;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Декоративный эффект свечения на фоне карточки */
+.privacy-card::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(255, 165, 0, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Заголовки */
+.privacy-title {
+    color: white;
+    font-weight: 850;
+    font-size: 3rem;
+    margin-bottom: 5px;
+    letter-spacing: -1px;
+}
+
+.privacy-date {
+    color: orange;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.privacy-divider {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, orange, transparent);
+    margin: 40px 0;
+    opacity: 0.5;
+}
+
+/* Стилизация текстовых секций */
+.privacy-section {
+    margin-bottom: 45px;
+}
+
+.privacy-section h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Маленький оранжевый квадрат перед подзаголовком для стиля */
+.privacy-section h3::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: orange;
+    display: inline-block;
+    border-radius: 2px;
+}
+
+.privacy-section p {
+    font-size: 1.1rem;
+    color: #b0b0b0;
+}
+
+/* Списки */
+.privacy-section ul {
+    list-style: none;
+    padding-left: 5px;
+}
+
+.privacy-section li {
+    margin-bottom: 12px;
+    padding-left: 30px;
+    position: relative;
+    font-size: 1.05rem;
+}
+
+.privacy-section li::after {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: orange;
+    font-weight: bold;
+}
+
+/* Кнопка возврата */
+.btn-back {
+    display: inline-block;
+    padding: 15px 40px;
+    background: transparent;
+    border: 2px solid orange;
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 800;
+    border-radius: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-back:hover {
+    background: orange;
+    color: #121212 !important;
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(255, 165, 0, 0.3);
+}
+
+/* Адаптация под мобильные */
+@media (max-width: 768px) {
+    .privacy-card {
+        padding: 30px 20px;
+        border-radius: 0; /* На мобилках лучше на весь экран */
+    }
+    .privacy-title {
+        font-size: 2rem;
+    }
+}

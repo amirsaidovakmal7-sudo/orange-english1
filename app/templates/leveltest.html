@@ -55,16 +55,15 @@
 
     <div class="row justify-content-center">
         <div class="col-lg-8">
-            <form action="/submit-test" method="POST">
+            <form action="/check-test" method="POST">
                 {% csrf_token %}
-
                 {% for q in questions %}
                 <div class="question-card mb-4">
                     <div class="question-number">Вопрос {{ forloop.counter }}</div>
                     <h3 class="question-text">{{ q.question_text }}</h3> <div class="options-grid">
                         {% for a in q.answer_set.all %}
                         <label class="option-container">
-                            <input type="radio" name="question_{{ q.id }}" value="{{ a.id }}" required>
+                            <input type="radio" name="answers[{{ q.id }}]" value="{{ a.id }}" required>
                             <span class="checkmark"></span>
                             <span class="option-label">{{ a.question_answer }}</span>
                         </label>
@@ -72,7 +71,6 @@
                     </div>
                 </div>
                 {% endfor %}
-
                 <div class="text-center mt-5">
                     <button type="submit" class="btn-test-submit">Узнать результат</button>
                 </div>
@@ -80,8 +78,6 @@
         </div>
     </div>
 </div>
-
-
 
 
 
@@ -117,17 +113,16 @@
             <div class="col-6 col-md-2">
                 <h5>Информация</h5>
                 <ul class="list-unstyled">
-                    <li><a href="#">Политика конфиденциальности</a></li>
-                    <li><a href="#">Условия использования</a></li>
+                    <li><a href="/policy">Политика конфиденциальности</a></li>
+                    <li><a href="/condition">Условия использования</a></li>
                 </ul>
             </div>
 
             <div class="col-6 col-md-2">
                 <h5>Контакты</h5>
                 <ul class="list-unstyled">
-                    <li><a href="#">Телефон</a></li>
-                    <li><a href="#">Email</a></li>
-                    <li><a href="#">Адреса филиалов</a></li>
+                    <li><a href="/phones">Телефон и адресса филлиалов</a></li>
+
                 </ul>
             </div>
 
