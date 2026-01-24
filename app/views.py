@@ -43,14 +43,40 @@ def check_test(request):
         questions = Question.objects.all()
         for q in questions:
             answer_id = request.POST.get(f'answers[{q.id}]')
-            User_answers.objects.create(question=answer_id).save()
+            User_answers.objects.create(question=q, answer_id=int(answer_id))
         return redirect('/leveltest2')
     return redirect('/leveltest')
 
+
+def get_level(count):
+    if count <= 10:
+        return 'A1 - Beginner'
+    elif count > 10 and count <= 20:
+        return 'A2 - Elementary'
+    elif count > 20 and count <= 30:
+        return 'B1 - Pre-Intermediate'
+    elif count > 30 and count <= 40:
+        return 'B1-B2 - Intermediate'
+    elif count > 40 and count <= 50:
+        return 'B2 - Intermediate'
+    elif count > 50 and count <= 60:
+        return 'C1 - Advanced'
+
 def leveltest2_page(request):
     answers = User_answers.objects.all()
+    count = 0
+    for a in answers:
+        right = Right_answer.objects.get(question=a.question)
+        if a.answer.question_answer == right.question_right_answer:
+            count += 1
+    User_answers.objects.all().delete()
+    right_answer = Right_answer.objects.all()
+    level = get_level(count)
     context = {
-        'answers': answers,
+    'answers': answers,
+    'count': count,
+    'level': level,
+    'right_answer': right_answer,
     }
     return render(request, 'leveltest2.html', context)
 

@@ -41,6 +41,7 @@ class Course(models.Model):
         return self.course_name
 
 
+
 class Question(models.Model):
     question_text = models.TextField('Введите вопрос')
     add_time = models.DateTimeField(auto_now_add=True)
@@ -78,5 +79,10 @@ class Right_answer(models.Model):
 
 class User_answers(models.Model):
     question = models.ForeignKey(Question, on_delete=models.CASCADE)
+    answer = models.ForeignKey(Answer, on_delete=models.CASCADE)
     add_time = models.DateTimeField(auto_now_add=True)
+
+
+
+
 

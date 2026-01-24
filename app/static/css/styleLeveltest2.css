@@ -1,0 +1,325 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #1e1e1e !important; /* тёмно-серый фон */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Логотип */
+.navbar-brand {
+    color: #ff8c00 !important; /* оранжевый */
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* Ссылки */
+.navbar .nav-link {
+    color: #ff8c00 !important;
+    font-weight: 500;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Hover эффект */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Активная ссылка */
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Dropdown меню */
+.dropdown-menu {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Dropdown пункты */
+.dropdown-item {
+    color: #ff8c00;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+/* Иконка бургера (мобилка) */
+.navbar-toggler {
+    border-color: #ff8c00;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #1a1a1a; /* тёмно-серый, как Navbar */
+    color: orange;
+}
+
+/* Заголовки в footer */
+footer h5 {
+    color: orange;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Обычный текст */
+footer small {
+    color: orange;
+    opacity: 0.8;
+}
+
+/* Ссылки */
+footer a {
+    color: orange !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    color: #ffd27f !important;
+    text-decoration: underline;
+}
+
+/* SVG-иконка */
+footer svg {
+    stroke: orange;
+}
+
+
+
+
+/* Главная карточка результата */
+.result-header-card {
+    background: linear-gradient(145deg, #1e1e1e, #161616);
+    border: 1px solid #333;
+    border-radius: 40px;
+    padding: 60px 30px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+}
+.result-score {
+    color: white;
+    font-weight: 900;
+    font-size: 5rem;
+    text-shadow: 0 0 40px rgba(255, 140, 0, 0.2);
+}
+.result-badge {
+    background: rgba(255, 165, 0, 0.1);
+    color: #ff8c00;
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+/* Кнопки */
+.btn-send-custom {
+    background: #ff8c00;
+    color: #121212 !important;
+    padding: 15px 35px;
+    border-radius: 16px;
+    text-decoration: none;
+    font-weight: 750;
+    display: inline-block;
+}
+.btn-outline-orange {
+    border: 2px solid #ff8c00;
+    color: #ff8c00 !important;
+    padding: 15px 35px;
+    border-radius: 16px;
+    text-decoration: none;
+    font-weight: 750;
+}
+
+/* Карточки ответов */
+.answer-review-card {
+    background: #1e1e1e;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-left: 6px solid #444; /* По умолчанию серый */
+    transition: 0.3s ease;
+}
+
+/* Цветные рамки (Критично важно) */
+.correct-border { border-left-color: #2ecc71 !important; }
+.wrong-border { border-left-color: #e74c3c !important; }
+
+.q-number { color: #ff8c00; font-weight: 700; font-size: 0.85rem; }
+.q-text { font-size: 1.2rem; font-weight: 600; margin: 15px 0; }
+
+.answer-box {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    border-radius: 12px;
+    background: #111;
+    border: 1px solid #333;
+}
+
+.right-answer-box {
+    margin-top: 15px;
+    padding: 15px 25px;
+    border-radius: 12px;
+    background: rgba(46, 204, 113, 0.05);
+    border: 1px dashed rgba(46, 204, 113, 0.4);
+    display: flex;
+    justify-content: space-between;
+}
+.val-right { color: #2ecc71; font-weight: 700; }
+
+.status-badge {
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+}
+.status-badge.correct { background: rgba(46, 204, 113, 0.1); color: #2ecc71; }
+.status-badge.wrong { background: rgba(231, 76, 60, 0.1); color: #e74c3c; }
+
+
+/* Блок вашего ответа */
+.answer-box .val {
+    color: #ffffff !important; /* Белый цвет для вашего ответа */
+    font-weight: 600;
+}
+
+/* Блок правильного ответа */
+.right-answer-box .val-right {
+    color: #2ecc71 !important; /* Яркий зеленый для правильного ответа */
+    font-weight: 700;
+}
+
+/* На всякий случай для меток "Ваш выбор" и "Правильный ответ" */
+.answer-box .label,
+.right-answer-box .label {
+    color: #bbbbbb !important; /* Светло-серый для названий полей */
+    font-size: 0.9rem;
+}
+
+/* Если текст внутри карточки все еще темный */
+.q-text {
+    color: #ffffff !important;
+}
+
+
+/* Стили счетчика баллов */
+.score-counter {
+    background: rgba(255, 255, 255, 0.05);
+    display: inline-block;
+    padding: 8px 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 140, 0, 0.2);
+}
+
+/* Принудительно светлый текст для всей карточки */
+.result-header-card h2,
+.result-header-card p,
+.result-header-card .level-title {
+    color: #ffffff !important;
+}
+
+/* Исправление видимости в анализе ответов */
+.answer-box .val {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.right-answer-box .val-right {
+    color: #2ecc71 !important;
+    font-weight: 700;
+}
+
+.answer-box .label,
+.right-answer-box .label {
+    color: #aaaaaa !important; /* Серый, но читаемый текст меток */
+}
+
+.q-text {
+    color: #ffffff !important;
+}
+
+/* Делаем число правильных ответов ярко-оранжевым или белым */
+.count-number {
+    color: #ff8c00 !important; /* Насыщенный оранжевый */
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-left: 10px;
+    margin-right: 5px;
+    text-shadow: 0 0 15px rgba(255, 140, 0, 0.3); /* Легкое свечение */
+}
+
+/* На всякий случай исправляем цвет для всех текстовых элементов в карточке */
+.result-header-card,
+.result-header-card * {
+    color: #ffffff; /* По умолчанию всё белое, если не задано иное */
+}
+
+/* Если вы хотите, чтобы текст "Результат:" тоже был четким */
+.score-counter .text-white {
+    color: #ffffff !important;
+}
+
+
+/* КНОПКА: ПОСМОТРЕТЬ КУРСЫ (Залитая) */
+.btn-send-custom {
+    background: linear-gradient(135deg, #ff8c00 0%, #ff5500 100%);
+    color: #000 !important;
+    padding: 14px 40px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+}
+
+.btn-send-custom:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(255, 140, 0, 0.5);
+    background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);
+    color: #000 !important;
+}
+
+.btn-send-custom:active {
+    transform: translateY(1px);
+}
+
+/* КНОПКА: КОНСУЛЬТАЦИЯ (Контурная) */
+.btn-outline-orange {
+    background: transparent;
+    color: #ff8c00 !important;
+    padding: 12px 38px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    border: 2px solid #ff8c00;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.btn-outline-orange:hover {
+    background: rgba(255, 140, 0, 0.1);
+    color: #ffffff !important;
+    border-color: #ffffff;
+    box-shadow: 0 0 20px rgba(255, 140, 0, 0.2);
+    transform: translateY(-3px);
+}

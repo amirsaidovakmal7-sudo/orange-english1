@@ -2,11 +2,171 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Тест</title>
+    <title>Результат теста</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/styleLeveltest2.css' %}">
 </head>
-<body>
-{% for u in answers %}
-<p> {{ u.question }} </p>
-{% endfor %}
+<body class="bg bg-dark">
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">Orange English</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+                aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="/">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/about">О нас</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="/courses">Доступные курсы</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Действие
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/leveltest">Узнать свой уровень английского</a></li>
+                        <li><a class="dropdown-item" href="/connect">Связаться с нами</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="container py-5">
+    <div class="result-header-card text-center mb-5">
+        <div class="result-badge">Тест завершен</div>
+
+        <h1 class="display-3 result-score">{{ count }}%</h1>
+
+        <div class="score-counter mb-4">
+            <span class="text-white opacity-75">Результат:</span>
+            <span class="text-orange fw-bold fs-4">{{ count }}</span>
+            <span class="text-white opacity-50 fs-5">/ 60</span>
+        </div>
+
+        <h2 class="level-title text-white">Ваш уровень: <span class="text-orange">{{ level }}</span></h2>
+
+        <div class="d-flex justify-content-center gap-3 mt-4 flex-wrap">
+    <a href="/courses" class="btn-send-custom">
+        Посмотреть курсы &nbsp;→
+    </a>
+    <a href="/connect" class="btn-outline-orange">
+        Консультация
+    </a>
+</div>
+    </div>
+</div>
+
+
+
+            <div class="row justify-content-center">
+    <div class="col-lg-9">
+        <h3 class="mb-4 fw-bold text-white">Анализ ответов:</h3>
+
+        {% for u in answers %}
+            {# Проходим по всем правильным ответам #}
+            {% for right in right_answer %}
+
+                {# Сравниваем ID вопроса в ответе пользователя и в правильном ответе #}
+                {% if right.question_id == u.question_id %}
+
+                    <div class="answer-review-card {% if u.answer.question_answer == right.question_right_answer %}correct-border{% else %}wrong-border{% endif %}">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="q-number">Вопрос {{ forloop.parentloop.counter }}</div>
+
+                            {# Сравниваем текст ответа пользователя и текст правильного ответа из модели Right_answer #}
+                            {% if u.answer.question_answer == right.question_right_answer %}
+                                <span class="status-badge correct">✓ Верно</span>
+                            {% else %}
+                                <span class="status-badge wrong">✗ Ошибка</span>
+                            {% endif %}
+                        </div>
+
+                        <p class="q-text text-white">{{ u.question.question_text }}</p>
+
+                        <div class="answer-box mb-2">
+                            <span class="label">Ваш выбор:</span>
+                            <span class="val text-white">{{ u.answer.question_answer|default:"Не выбран" }}</span>
+                        </div>
+
+                        {# Если тексты ответов не совпали, выводим блок с правильным ответом #}
+                        {% if u.answer.question_answer != right.question_right_answer %}
+                            <div class="right-answer-box">
+                                <span class="label">Правильный ответ:</span>
+                                <span class="val-right">{{ right.question_right_answer }}</span>
+                            </div>
+                        {% endif %}
+                    </div>
+
+                {% endif %}
+            {% endfor %}
+        {% endfor %}
+    </div>
+</div>
+</div>
+
+<footer class="container-fluid py-5">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-12 col-md-3 mb-3">
+                <h5>Orange English</h5>
+                <small class="d-block mb-3">© 2017–2025</small>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <h5>Навигация</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/about">О нас</a></li>
+                    <li><a href="/courses">Курсы</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h5>Действия</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/leveltest">Узнать уровень английского</a></li>
+                    <li><a href="/connect">Связаться с нами</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <h5>Информация</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/policy">Политика конфиденциальности</a></li>
+                    <li><a href="/condition">Условия использования</a></li>
+                </ul>
+            </div>
+
+            <div class="col-6 col-md-2">
+                <h5>Контакты</h5>
+                <ul class="list-unstyled">
+                    <li><a href="/phones">Телефон и адресса филлиалов</a></li>
+
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
 </html>
